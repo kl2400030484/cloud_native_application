@@ -37,4 +37,4 @@ jobs:
       - name: Push Docker image
         if: github.ref == 'refs/heads/main'   # Only push on main branch
         run: |
-          docker push lavanyasusanna/myapp:${{ github.sha }}
+          docker push kl2400030484/myapp:${{ github.sha }}
